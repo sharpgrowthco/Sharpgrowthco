@@ -5,51 +5,55 @@
 
   const ROUTES = {
     '/': {
-      title: 'Sharp Growth Co. | Alberta Marketing Agency for Local Business Growth',
-      description: 'Sharp Growth Co. helps Alberta businesses grow with strategic marketing, custom website design, social media management, content creation, branding, and local visibility campaigns.',
-      keywords: 'Alberta marketing agency, Okotoks marketing agency, Calgary marketing consultant, website design Alberta, social media management Alberta, local business marketing',
+      title: 'Okotoks Marketing Agency & Web Design | Sharp Growth Co.',
+      description: 'Boutique marketing agency in Okotoks, Alberta. Custom websites, social media, content and branding for Okotoks, Calgary and Foothills businesses.',
+      keywords: 'Okotoks marketing agency, web design Okotoks, social media management Okotoks, Calgary marketing agency, Foothills small business marketing, website design Calgary',
       image: DEFAULT_IMAGE
     },
     '/services': {
-      title: 'Marketing Services in Alberta | Web Design, Social Media & Content',
-      description: 'Explore Sharp Growth Co. marketing services for Alberta businesses, including custom website design, social media management, content creation, branding, events, and marketing strategy.',
-      keywords: 'marketing services Alberta, website design Calgary, web design Okotoks, social media management Alberta, content creation Alberta, branding agency Alberta',
+      title: 'Web Design & Social Media Services | Okotoks & Calgary',
+      description: 'Website design, social media management, content and branding for small businesses in Okotoks, Calgary, High River and the Foothills.',
+      keywords: 'web design Okotoks, website designer Calgary, social media management Okotoks, content creation Calgary, branding Okotoks, small business marketing services Alberta',
       image: `${SITE_URL}/assets/images/alberta-marketing-agency-services-brand-web-social-media.webp`
     },
     '/about': {
-      title: 'About Sharp Growth Co. | Alberta Marketing Strategist Jenna',
-      description: 'Meet Jenna, the Alberta marketing strategist behind Sharp Growth Co., helping local businesses build stronger brands, better websites, and more consistent online visibility.',
-      keywords: 'Alberta marketing strategist, Okotoks marketing expert, Calgary marketing consultant, Sharp Growth Co founder, local business marketing Alberta',
+      title: 'Meet Jenna | Okotoks Marketing Strategist | Sharp Growth Co.',
+      description: 'Meet Jenna, the Okotoks-based marketing strategist behind Sharp Growth Co. Websites, social media and strategy, and you always work with me directly.',
+      keywords: 'Okotoks marketing strategist, Okotoks marketing expert, Calgary marketing consultant, Sharp Growth Co founder Jenna, Foothills marketing',
       image: `${SITE_URL}/assets/images/alberta-marketing-strategist-jenna-founder-headshot.webp`
     },
     '/packages': {
-      title: 'Marketing Packages for Alberta Businesses | Sharp Growth Co.',
-      description: 'Compare Sharp Growth Co. marketing packages for Alberta businesses, from website design and content creation to full-service local growth plans.',
-      keywords: 'marketing packages Alberta, website packages Alberta, social media packages Alberta, local business marketing packages, Okotoks marketing agency pricing',
+      title: 'Website & Social Media Packages | Okotoks | Sharp Growth Co.',
+      description: 'Clear pricing for Okotoks and Calgary businesses: website redesigns from $1,200, social media setup for $597, and monthly content from $1,200/mo.',
+      keywords: 'website packages Okotoks, website cost Calgary, social media packages Okotoks, social media management pricing Calgary, marketing packages Foothills',
       image: `${SITE_URL}/assets/images/local-business-marketing-dashboard-alberta-growth-analytics.webp`
     },
     '/contact': {
-      title: 'Contact Sharp Growth Co. | Book an Alberta Marketing Consultation',
-      description: 'Contact Sharp Growth Co. to book a marketing consultation for website design, social media, content creation, branding, and growth strategy across Alberta.',
-      keywords: 'book marketing consultation Alberta, contact marketing agency Okotoks, Calgary marketing consultation, Alberta website design consultation',
+      title: 'Book a Free Marketing Consultation | Okotoks & Calgary',
+      description: 'Book a complimentary consultation with Sharp Growth Co. in Okotoks and get a clear plan for your website, social media and branding.',
+      keywords: 'marketing consultation Okotoks, contact marketing agency Okotoks, Calgary web design consultation, free marketing consultation Foothills',
       image: DEFAULT_IMAGE
     },
     '/thank-you': {
       title: 'Application Received | Sharp Growth Co.',
       description: 'Thank you for contacting Sharp Growth Co. I received your inquiry and will follow up within 1–2 business days.',
-      keywords: 'Sharp Growth Co contact confirmation, Alberta marketing consultation follow up',
+      keywords: 'Sharp Growth Co contact confirmation',
       image: DEFAULT_IMAGE,
       robots: 'noindex, follow'
     },
     '/work': {
-      title: 'Marketing Portfolio | Alberta Web Design, Branding & Content Work',
-      description: 'View Sharp Growth Co. portfolio examples across website design, branding, content creation, social media campaigns, events, and local business marketing in Alberta.',
-      keywords: 'marketing portfolio Alberta, website design portfolio Calgary, branding portfolio Alberta, social media portfolio Alberta, Sharp Growth Co work',
+      title: 'Portfolio & Client Results | Sharp Growth Co. Okotoks',
+      description: 'Client work from Sharp Growth Co., including the Gather & Grow website, branding and booking setup. Web design for Okotoks and Calgary businesses.',
+      keywords: 'web design portfolio Okotoks, website design examples Calgary, branding portfolio Okotoks, Sharp Growth Co work, Gather and Grow website',
       image: `${SITE_URL}/assets/images/website-design-calgary-portfolio-modern-business-site.webp`
     }
   };
 
   const TEXT_FIXES = new Map([
+    ['complementary consultation', 'complimentary consultation'],
+    ["I'm Jenna, a marketing expert helping local Alberta businesses grow online.", "I'm Jenna, a marketing expert helping Okotoks, Calgary and Foothills businesses grow online."],
+    ['I work exclusively with local Alberta businesses', 'From my home base in Okotoks, I work exclusively with local businesses across Alberta'],
+    ['Local Alberta Marketing', 'Okotoks & Calgary Marketing'],
     ['local Alberta based marketing expert', 'local Alberta-based marketing expert'],
     ['restaurants, salons, spas, real estate, schools etc.', 'restaurants, salons, spas, real estate, schools, and other service-based businesses.'],
     ['helped with integrating and branding an easy-to-use booking website', 'helped integrate and brand an easy-to-use booking website'],
@@ -128,36 +132,49 @@
       '@type': 'ProfessionalService',
       '@id': `${SITE_URL}/#business`,
       name: BRAND,
-      url: SITE_URL,
+      alternateName: 'Sharp Growth Co. Okotoks',
+      url: `${SITE_URL}/`,
+      logo: `${SITE_URL}/assets/images/sharp-growth-co-logo-website-header.png`,
       image: DEFAULT_IMAGE,
-      description: ROUTES['/'].description,
-      areaServed: [
-        { '@type': 'AdministrativeArea', name: 'Alberta' },
-        { '@type': 'City', name: 'Okotoks' },
-        { '@type': 'City', name: 'Calgary' },
-        { '@type': 'City', name: 'Edmonton' },
-        { '@type': 'City', name: 'Red Deer' },
-        { '@type': 'City', name: 'Lethbridge' }
-      ],
+      description: 'Sharp Growth Co. is a boutique marketing agency in Okotoks, Alberta, offering custom website design, social media management, content creation and branding for small businesses in Okotoks, Calgary and the Foothills.',
+      email: 'SharpGrowthCo@gmail.com',
+      priceRange: '$$',
+      currenciesAccepted: 'CAD',
       address: {
         '@type': 'PostalAddress',
+        addressLocality: 'Okotoks',
         addressRegion: 'AB',
         addressCountry: 'CA'
       },
+      areaServed: [
+        { '@type': 'City', name: 'Okotoks' },
+        { '@type': 'City', name: 'Calgary' },
+        { '@type': 'City', name: 'High River' },
+        { '@type': 'City', name: 'Black Diamond' },
+        { '@type': 'City', name: 'Turner Valley' },
+        { '@type': 'Place', name: 'De Winton' },
+        { '@type': 'AdministrativeArea', name: 'Foothills County' },
+        { '@type': 'AdministrativeArea', name: 'Alberta' }
+      ],
       founder: {
         '@type': 'Person',
         name: 'Jenna',
-        jobTitle: 'Marketing Strategist'
+        jobTitle: 'Founder & Marketing Strategist',
+        worksFor: { '@id': `${SITE_URL}/#business` }
       },
-      serviceType: [
-        'Marketing Strategy',
-        'Website Design',
-        'Social Media Management',
-        'Content Creation',
-        'Branding',
-        'Local Event Marketing'
-      ],
-      sameAs: ['https://calendly.com/sharpgrowthco']
+      memberOf: { '@type': 'Organization', name: 'Okotoks Chamber of Commerce' },
+      knowsAbout: ['Website design', 'Local SEO', 'Social media management', 'Content creation', 'Branding', 'Marketing strategy'],
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        name: 'Marketing packages',
+        itemListElement: [
+          { '@type': 'Offer', name: 'Website Refresh', description: 'Custom website redesign (up to 5 pages), mobile-first build, SEO-friendly structure and basic on-page SEO.', price: '1200', priceCurrency: 'CAD', url: `${SITE_URL}/packages/` },
+          { '@type': 'Offer', name: 'The Spark', description: 'Social media audit and strategy, 30-day content calendar, branded templates, coaching call and 2 Reels.', price: '597', priceCurrency: 'CAD', url: `${SITE_URL}/packages/` },
+          { '@type': 'Offer', name: 'The Content Queen', description: 'Monthly social media content: 4 Reels or TikToks, 12 designed posts, content calendar and performance review.', priceSpecification: { '@type': 'UnitPriceSpecification', price: '1200', priceCurrency: 'CAD', unitText: 'MONTH' }, url: `${SITE_URL}/packages/` },
+          { '@type': 'Offer', name: 'The Full Sharp', description: 'Fully managed social media: 8 Reels or TikToks per month, posting and scheduling, campaigns, event coverage and weekly reporting.', priceSpecification: { '@type': 'UnitPriceSpecification', price: '2500', priceCurrency: 'CAD', unitText: 'MONTH' }, url: `${SITE_URL}/packages/` }
+        ]
+      },
+      potentialAction: { '@type': 'ReserveAction', target: 'https://calendly.com/sharpgrowthco', name: 'Book a free consultation' }
     };
 
     const breadcrumbItems = [
@@ -191,7 +208,9 @@
   }
 
   function applyFaqSchema() {
-    if (normalizePath(window.location.pathname) !== '/') {
+    const path = normalizePath(window.location.pathname);
+    const faqs = (window.SGC_FAQS || {})[path];
+    if (!faqs || !faqs.length) {
       const existing = document.getElementById('sgc-faq-schema');
       if (existing) existing.remove();
       return;
@@ -199,32 +218,7 @@
     setJsonLd('sgc-faq-schema', {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What types of businesses do you work with?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Sharp Growth Co. specializes in local Alberta businesses, including restaurants, spas, salons, wellness brands, real estate professionals, schools, retail shops, and service providers.'
-          }
-        },
-        {
-          '@type': 'Question',
-          name: 'What is included in a free consultation?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'The free consultation is a no-pressure conversation about your business, current marketing, goals, and practical recommendations for improving visibility and growth.'
-          }
-        },
-        {
-          '@type': 'Question',
-          name: 'What areas of Alberta do you serve?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Sharp Growth Co. is based in the Okotoks and Calgary area and works with businesses across Alberta, including Calgary, Edmonton, Red Deer, Lethbridge, and surrounding communities.'
-          }
-        }
-      ]
+      mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } }))
     });
   }
 

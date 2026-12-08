@@ -41,14 +41,15 @@
     setImportant(element, 'justify-content', 'center');
     setImportant(element, 'gap', '0.58em');
     setImportant(element, 'box-sizing', 'border-box');
-    setImportant(element, 'border', '1px solid rgba(255, 244, 202, 0.92)');
+    setImportant(element, 'border', '1px solid rgba(240,220,170,.85)');
     setImportant(element, 'border-radius', '9999px');
     setImportant(element, 'overflow', 'hidden');
-    setImportant(element, 'background', 'radial-gradient(120% 125% at 88% 18%, rgba(255, 255, 255, 0.96) 0%, rgba(255, 250, 233, 0.82) 18%, rgba(255, 244, 198, 0.34) 35%, rgba(255, 255, 255, 0) 54%), radial-gradient(115% 115% at 18% 16%, rgba(255, 251, 226, 0.88) 0%, rgba(246, 213, 122, 0.58) 32%, rgba(255, 255, 255, 0) 55%), linear-gradient(92deg, #d8a33b 0%, #f3cf69 34%, #e1aa2f 64%, #bc7920 100%)');
-    setImportant(element, 'background-color', '#e0ad33');
-    setImportant(element, 'background-image', 'radial-gradient(120% 125% at 88% 18%, rgba(255, 255, 255, 0.96) 0%, rgba(255, 250, 233, 0.82) 18%, rgba(255, 244, 198, 0.34) 35%, rgba(255, 255, 255, 0) 54%), radial-gradient(115% 115% at 18% 16%, rgba(255, 251, 226, 0.88) 0%, rgba(246, 213, 122, 0.58) 32%, rgba(255, 255, 255, 0) 55%), linear-gradient(92deg, #d8a33b 0%, #f3cf69 34%, #e1aa2f 64%, #bc7920 100%)');
-    setImportant(element, 'background-size', '100% 100%, 100% 100%, 100% 100%');
-    setImportant(element, 'background-position', 'center center');
+    setImportant(element, 'background', 'linear-gradient(105deg, rgba(255,255,255,0) 38%, rgba(255,255,255,.18) 44%, rgba(255,250,235,.7) 50%, rgba(255,255,255,.18) 56%, rgba(255,255,255,0) 62%), radial-gradient(120% 130% at 85% 12%, rgba(255,247,226,.78) 0%, rgba(246,228,186,.42) 22%, rgba(255,255,255,0) 50%), radial-gradient(110% 120% at 15% 10%, rgba(250,236,200,.62) 0%, rgba(214,178,110,.32) 30%, rgba(255,255,255,0) 55%), linear-gradient(95deg, #8e6a2c 0%, #c79d5b 24%, #e9cf98 46%, #d2aa63 62%, #a87e3a 82%, #7d5a22 100%)');
+    setImportant(element, 'background-color', '#b98d4a');
+    setImportant(element, 'background-image', 'linear-gradient(105deg, rgba(255,255,255,0) 38%, rgba(255,255,255,.18) 44%, rgba(255,250,235,.7) 50%, rgba(255,255,255,.18) 56%, rgba(255,255,255,0) 62%), radial-gradient(120% 130% at 85% 12%, rgba(255,247,226,.78) 0%, rgba(246,228,186,.42) 22%, rgba(255,255,255,0) 50%), radial-gradient(110% 120% at 15% 10%, rgba(250,236,200,.62) 0%, rgba(214,178,110,.32) 30%, rgba(255,255,255,0) 55%), linear-gradient(95deg, #8e6a2c 0%, #c79d5b 24%, #e9cf98 46%, #d2aa63 62%, #a87e3a 82%, #7d5a22 100%)');
+    setImportant(element, 'background-size', '260% 100%, 100% 100%, 100% 100%, 100% 100%');
+    setImportant(element, 'background-repeat', 'no-repeat');
+    setImportant(element, 'animation', 'sgcGoldShine 4.2s ease-in-out infinite');
     setImportant(element, 'color', '#1c130f');
     setImportant(element, '-webkit-text-fill-color', '#1c130f');
     setImportant(element, 'font-family', "'Outfit', 'Raleway', sans-serif");
@@ -415,9 +416,6 @@
         element.classList.add(GOLD_CLASS, APPLY_CLASS);
         applyInlineGold(element);
         setImportant(element, 'border-radius', '9999px');
-        setImportant(element, 'background', 'linear-gradient(92deg, #c8871f 0%, #f1c95c 34%, #d99d28 68%, #a96b18 100%)');
-        setImportant(element, 'background-color', '#dba239');
-        setImportant(element, 'background-image', 'linear-gradient(92deg, #c8871f 0%, #f1c95c 34%, #d99d28 68%, #a96b18 100%)');
         setImportant(element, 'box-shadow', '0 16px 28px rgba(95, 64, 25, 0.24), 0 6px 14px rgba(214, 165, 62, 0.18)');
       });
   }
