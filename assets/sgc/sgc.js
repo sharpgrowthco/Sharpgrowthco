@@ -27,6 +27,10 @@ if(hel){const txt=hel.textContent;hel.textContent='';
 /* tap pop for location pills */
 {const tw=$$('.towns span');tw.forEach(t=>t.addEventListener('click',()=>{const on=!t.classList.contains('on');tw.forEach(x=>x.classList.remove('on'));if(on)t.classList.add('on')}))}
 
+/* back to top */
+{const tt=$('#toTop');if(tt){const f=()=>tt.classList.toggle('show',scrollY>innerHeight*.8);addEventListener('scroll',f,{passive:true});f();
+ tt.addEventListener('click',()=>{if(window.__lenis)window.__lenis.scrollTo(0,{duration:1.4});else scrollTo({top:0,behavior:reduce?'auto':'smooth'})})}}
+
 /* hero video pause */
 const hv=$('#heroVid'),vt=$('#vidToggle');
 if(hv){if(reduce){hv.pause();hv.removeAttribute('autoplay')}
@@ -60,7 +64,7 @@ if(!window.gsap){killLoader()}
 else{
 gsap.registerPlugin(ScrollTrigger);
 let lenis=null;
-if(window.Lenis&&!reduce){lenis=new Lenis({duration:1.15,easing:t=>Math.min(1,1.001-2**(-10*t))});
+if(window.Lenis&&!reduce){lenis=new Lenis({duration:1.15,easing:t=>Math.min(1,1.001-2**(-10*t))});window.__lenis=lenis;
  lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
 $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=a.getAttribute('href');if(t.length<2)return;const el=$(t);if(!el)return;e.preventDefault();lenis?lenis.scrollTo(el,{offset:-70}):el.scrollIntoView({behavior:'smooth'})}));
 

@@ -556,3 +556,22 @@ footer .note a{transition:color .3s}footer .note a:hover{color:var(--g4)}
 .chips input:checked+span::before{content:"";position:absolute;top:-10%;bottom:-10%;left:0;width:40%;z-index:-1;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);animation:shine 3.4s cubic-bezier(.4,0,.2,1) infinite}
 .chips label:hover input:checked+span{background:linear-gradient(110deg,#e8c988,#fbefd0 45%,#f1d9a6);color:var(--esp)}
 @media(prefers-reduced-motion:reduce){.chips input:checked+span::before{display:none}}
+/* back-to-top gold circle */
+.totop{position:fixed;right:clamp(16px,2.4vw,32px);bottom:clamp(16px,2.4vw,32px);z-index:60;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:var(--esp);
+ background:var(--goldgrad);background-size:200% 100%;border:1px solid rgba(255,236,190,.65);box-shadow:0 12px 28px -10px rgba(185,138,59,.8),inset 0 1px 0 rgba(255,255,255,.55);overflow:hidden;isolation:isolate;
+ opacity:0;visibility:hidden;transform:translateY(16px) scale(.9);transition:opacity .4s,visibility .4s,transform .45s cubic-bezier(.3,1.4,.5,1),box-shadow .35s,background .35s}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop::before{content:"";position:absolute;top:-10%;bottom:-10%;left:0;width:45%;z-index:-1;background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);animation:shine 3.6s cubic-bezier(.4,0,.2,1) infinite}
+.totop:hover,.totop:active,.totop:focus-visible{background:linear-gradient(110deg,#e8c988,#fbefd0 45%,#f1d9a6);transform:translateY(-4px) scale(1.06);box-shadow:0 16px 34px -10px rgba(232,201,136,.95),0 0 0 3px rgba(232,201,136,.25)}
+.totop svg{transition:transform .35s}.totop:hover svg{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){.totop::before{display:none}}
+/* Ready to begin: mobile layout fix */
+@media(max-width:860px){
+ .cta-grid{grid-template-columns:minmax(0,1fr);gap:40px}
+ .lap{justify-self:center;width:100%;max-width:420px}
+ .lap-in{aspect-ratio:16/10;padding:14px 14px 10px}
+ .chart{height:auto;flex:1;min-height:0}
+ .lap-kpi{flex-wrap:wrap;gap:4px 8px;font-size:9.5px;letter-spacing:.1em}
+ .cta .ctas{flex-direction:column;align-items:flex-start;gap:12px}
+ .cta .btn{min-height:52px;padding:0 24px;font-size:17px;white-space:nowrap}
+}
